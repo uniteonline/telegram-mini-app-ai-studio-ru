@@ -1,5 +1,7 @@
 # telegram-mini-app-ai-studio-ru
 
+> **Modelseed Messengers AI Suite:** [Все 4 открытых MIT-шаблона и калькулятор экономии → modelseed.dev/messengers/](https://modelseed.dev/messengers/) · [Разбор архитектуры и цен 2026 (Блог) →](https://modelseed.dev/blog/whatsapp-telegram-ai-bot-v-rossii-2026/)
+
 Минималистичный, готовый к запуску **Telegram Mini App (TMA) AI Studio** для РФ и СНГ с нулевым количеством внешних npm-зависимостей: единый интерфейс внутри Telegram для мультимодельного чата (**DeepSeek V4.1 Flash**, **GPT-6.2 Sol**, **Claude Sonnet 5.6 / Opus 5.6**), генерации изображений (**Doubao-Seedream-5.0-pro**) и асинхронной генерации видео (**Doubao-Seedance-2.5**) через шлюз Modelseed (`https://ruapi.modelseed.dev` без VPN в РФ; `https://api.modelseed.dev` для Казахстана и зарубежья).
 
 ---
