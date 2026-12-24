@@ -1,8 +1,8 @@
-# telegram-mini-app-ai-studio-ru
+# telegram-mini-app-ai-studio-ru — ИИ-бот Телеграм Mini App: DeepSeek, Claude, Gemini, Seedance 2.5 и Seedream 5.0 (MIT)
 
-> **Modelseed Messengers AI Suite:** [Все 4 открытых MIT-шаблона и калькулятор экономии → modelseed.dev/messengers/](https://modelseed.dev/messengers/) · [Разбор архитектуры и цен 2026 (Блог) →](https://modelseed.dev/blog/whatsapp-telegram-ai-bot-v-rossii-2026/)
+> **Modelseed AI Agents & Messengers Suite:** [Все 4 открытых MIT-шаблона ИИ-агентов → modelseed.dev/messengers/](https://modelseed.dev/messengers/) · [Seedance 2.5 генерация видео в России →](https://modelseed.dev/docs/seedance-2-5-api-dreamina-v-rossii/) · [Seedream 5.0 Pro API →](https://modelseed.dev/models/seedream/) · [Claude в России (−71%) →](https://modelseed.dev/claude-opus-5-6/)
 
-Минималистичный, готовый к запуску **Telegram Mini App (TMA) AI Studio** для РФ и СНГ с нулевым количеством внешних npm-зависимостей: единый интерфейс внутри Telegram для мультимодельного чата (**DeepSeek V4.1 Flash**, **GPT-6.2 Sol**, **Claude Sonnet 5.6 / Opus 5.6**), генерации изображений (**Doubao-Seedream-5.0-pro**) и асинхронной генерации видео (**Doubao-Seedance-2.5**) через шлюз Modelseed (`https://ruapi.modelseed.dev` без VPN в РФ; `https://api.modelseed.dev` для Казахстана и зарубежья).
+Минималистичный, готовый к запуску **Telegram Mini App (TMA) и ИИ-бот Телеграм** с 0 внешних npm-зависимостей: единый интерфейс внутри Telegram для работы с нейросетями на русском без VPN — чат (**DeepSeek 4.1 API**, **GPT-6.2 Sol**, **Claude Opus 5.6 / Sonnet 5.6**, **Gemini 4 в России**), **генерация изображений Seedream 5.0 Pro** и **генерация видео нейросетью Seedance 2.5** через единый [API-ключ Modelseed](https://modelseed.dev/docs/ai-api-gateway/) (`https://ruapi.modelseed.dev` в РФ; `https://api.modelseed.dev` для КЗ/мира).
 
 ---
 
