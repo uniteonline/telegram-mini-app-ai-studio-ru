@@ -1,0 +1,31 @@
+{
+  "name": "telegram-mini-app-ai-studio-ru",
+  "version": "1.0.0",
+  "description": "Zero-dependency Telegram Mini App (TMA) AI Studio starter for Russia/CIS: multi-model chat (DeepSeek V4.1 Flash, GPT-6.2 Sol, Claude Sonnet/Opus 5.6), Seedream 5.0 Pro images, and Seedance 2.5 async video on Modelseed.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "keywords": [
+    "telegram-mini-app",
+    "tma",
+    "ai-studio",
+    "deepseek",
+    "claude",
+    "gpt",
+    "seedream",
+    "seedance",
+    "telegram-stars",
+    "modelseed"
+  ],
+  "homepage": "https://modelseed.dev/docs/media-api/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uniteonline/telegram-mini-app-ai-studio-ru.git"
+  }
+}

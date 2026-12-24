@@ -1,0 +1,8 @@
+services:
+  tma-studio:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3200}:3200"
+    env_file:
+      - .env

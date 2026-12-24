@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>AI Studio — Telegram Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <div>
+            <h1>AI Studio</h1>
+            <p class="subtitle">Modelseed RU Gateway</p>
+          </div>
+        </div>
+        <div id="balance-pill" class="balance-pill" title="Доступный баланс кредитов">
+          ⚡ <span id="balance-value">--</span> кр.
+        </div>
+      </header>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab active" data-tab="chat" role="tab" aria-selected="true">Чат</button>
+        <button class="tab" data-tab="image" role="tab" aria-selected="false">Seedream 5.0</button>
+        <button class="tab" data-tab="video" role="tab" aria-selected="false">Seedance 2.5</button>
+      </nav>
+
+      <div id="error-banner" class="error-banner hidden" role="alert"></div>
+
+      <!-- Tab 1: Multi-Model Chat -->
+      <section id="panel-chat" class="panel active">
+        <div class="control-row">
+          <label for="chat-model-select">Модель</label>
+          <select id="chat-model-select"></select>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+          <div class="msg assistant">
+            Выберите модель (DeepSeek V4.1 Flash, GPT-6.2 Sol, Claude Sonnet/Opus 5.6) и задайте вопрос.
+          </div>
+        </div>
+        <form id="chat-form" class="composer">
+          <textarea id="chat-input" rows="2" placeholder="Напишите запрос..." required></textarea>
+          <button type="submit" id="chat-submit" class="btn-primary">Отправить</button>
+        </form>
+      </section>
+
+      <!-- Tab 2: Seedream 5.0 Pro Image -->
+      <section id="panel-image" class="panel">
+        <form id="image-form" class="media-form">
+          <label for="image-prompt">Описание изображения (Seedream 5.0 Pro)</label>
+          <textarea
+            id="image-prompt"
+            rows="3"
+            placeholder="Неоновый киберпанк-трамвай на вечернем Невском проспекте, кинематографический свет, 8k"
+            required
+          ></textarea>
+          <div class="control-row">
+            <label for="image-size">Формат</label>
+            <select id="image-size">
+              <option value="1024x1024">1:1 (1024×1024)</option>
+              <option value="1280x720">16:9 (1280×720)</option>
+              <option value="720x1280">9:16 (720×1280)</option>
+            </select>
+          </div>
+          <button type="submit" id="image-submit" class="btn-primary">Сгенерировать (8 кр.)</button>
+        </form>
+        <div id="image-result" class="media-result hidden"></div>
+      </section>
+
+      <!-- Tab 3: Seedance 2.5 Async Video -->
+      <section id="panel-video" class="panel">
+        <form id="video-form" class="media-form">
+          <label for="video-prompt">Сценарий видео (Seedance 2.5)</label>
+          <textarea
+            id="video-prompt"
+            rows="3"
+            placeholder="Плавный облёт камеры вокруг футуристичной кофейни под мягким снегопадом"
+            required
+          ></textarea>
+          <div class="control-grid">
+            <div class="control-row">
+              <label for="video-duration">Длительность</label>
+              <select id="video-duration">
+                <option value="5">5 сек</option>
+                <option value="10">10 сек</option>
+              </select>
+            </div>
+            <div class="control-row">
+              <label for="video-aspect">Соотношение</label>
+              <select id="video-aspect">
+                <option value="16:9">16:9</option>
+                <option value="9:16">9:16 (Reels/Shorts)</option>
+                <option value="1:1">1:1</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" id="video-submit" class="btn-primary">Создать видео (25 кр.)</button>
+        </form>
+        <div id="video-status" class="status-box hidden"></div>
+        <div id="video-result" class="media-result hidden"></div>
+      </section>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
