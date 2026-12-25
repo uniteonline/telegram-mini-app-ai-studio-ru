@@ -1,5 +1,8 @@
 # telegram-mini-app-ai-studio-ru — ИИ-бот Телеграм Mini App: DeepSeek, Claude, Gemini, Seedance 2.5 и Seedream 5.0 (MIT)
 
+> 🎙️ **Новинка (MIT):** [`ru-open-skydive`](https://github.com/uniteonline/ru-open-skydive) — открытый русскоязычный голосовой ИИ-агент для Windows (аналог OpenAI Skydive, DeepSeek V4.1 + Claude 5.6, защита банков РФ и Госуслуг) · [Разбор и запуск за 60 сек →](https://modelseed.dev/blog/openai-skydive-analog-na-russkom-golosovoe-upravlenie-pk/?utm_source=github&utm_medium=sibling_repo&utm_campaign=ru-open-skydive)
+
+
 > **Modelseed AI Agents & Messengers Suite:** [Все 4 открытых MIT-шаблона ИИ-агентов → modelseed.dev/messengers/](https://modelseed.dev/messengers/) · [Seedance 2.5 генерация видео в России →](https://modelseed.dev/docs/seedance-2-5-api-dreamina-v-rossii/) · [Seedream 5.0 Pro API →](https://modelseed.dev/models/seedream/) · [Claude в России (−71%) →](https://modelseed.dev/claude-opus-5-6/)
 
 Минималистичный, готовый к запуску **Telegram Mini App (TMA) и ИИ-бот Телеграм** с 0 внешних npm-зависимостей: единый интерфейс внутри Telegram для работы с нейросетями на русском без VPN — чат (**DeepSeek 4.1 API**, **GPT-6.2 Sol**, **Claude Opus 5.6 / Sonnet 5.6**, **Gemini 4 в России**), **генерация изображений Seedream 5.0 Pro** и **генерация видео нейросетью Seedance 2.5** через единый [API-ключ Modelseed](https://modelseed.dev/docs/ai-api-gateway/) (`https://ruapi.modelseed.dev` в РФ; `https://api.modelseed.dev` для КЗ/мира).
